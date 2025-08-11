@@ -1,0 +1,31 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+.button {
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.text-field {
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 8;
+    -fx-padding: 5;
+}
+
+.combo-box, .date-picker {
+    -fx-border-radius: 8;
+}
+
+.table-view {
+    -fx-table-cell-border-color: transparent;
+    -fx-selection-bar: #90caf9;
+}
+
+}
